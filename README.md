@@ -1,6 +1,6 @@
 # Bandori Skills — BanG Dream! 角色扮演技能集
 
-> 为 [OpenCode](https://opencode.ai) AI 助手打造的 BanG Dream! 少女乐团派对角色扮演技能包。
+> 为各种 AI Agent 助手打造的 BanG Dream! 少女乐团派对角色扮演技能包。
 
 本仓库包含 **41 个 BanG Dream! 主要角色** 的完整角色扮演技能定义，覆盖 Afterglow、Hello, Happy World!、Morfonica、MyGO!!!!!、Pastel\*Palettes、Poppin'Party、RAISE A SUILEN、Roselia 八支乐团的角色。
 
